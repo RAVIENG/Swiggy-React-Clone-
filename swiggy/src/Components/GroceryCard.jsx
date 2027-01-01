@@ -1,6 +1,6 @@
 export default function GroceryCard({ foodData }) {
   return (
-    <div className="flex flex-col">
+    <div className="flex-none ">
       <a href={foodData.action?.link}>
         <img
           className="w-40 h-50 object-cover"
@@ -10,7 +10,7 @@ export default function GroceryCard({ foodData }) {
           }
         />
       </a>
-      <h2>{foodData.action.text}</h2>
+      <h2 className="text-center text-bold">{foodData.action.text}</h2>
     </div>
   );
 }
